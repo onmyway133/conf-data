@@ -1,0 +1,15 @@
+{
+  "name": "CityJS Conference Athens 2027",
+  "year": 2027,
+  "url": "https://athens.cityjsconf.org/",
+  "startDate": "2027-10-20",
+  "endDate": "2027-10-22",
+  "city": "Athens",
+  "country": "GR",
+  "topics": [
+    "JavaScript",
+    "Data/AI",
+    "Web"
+  ],
+  "source": "site"
+}

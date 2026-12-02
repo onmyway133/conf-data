@@ -1,0 +1,13 @@
+{
+  "name": "Agentic Engineering Days Zurich 2027",
+  "year": 2027,
+  "url": "https://www.agenticdays.com/",
+  "startDate": "2027-11-17",
+  "endDate": "2027-11-18",
+  "city": "Zurich",
+  "country": "CH",
+  "topics": [
+    "Data/AI"
+  ],
+  "source": "site"
+}

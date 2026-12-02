@@ -1,0 +1,13 @@
+{
+  "name": "AI World Congress 2027",
+  "year": 2027,
+  "url": "https://aiconference.london/",
+  "startDate": "2027-06-22",
+  "endDate": "2027-06-23",
+  "city": "London",
+  "country": "GB",
+  "topics": [
+    "Data/AI"
+  ],
+  "source": "site"
+}

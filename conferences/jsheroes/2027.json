@@ -1,0 +1,15 @@
+{
+  "name": "JSHeroes 2027",
+  "year": 2027,
+  "url": "https://jsheroes.io/",
+  "startDate": "2027-05-27",
+  "endDate": "2027-05-28",
+  "city": "Cluj-Napoca",
+  "country": "RO",
+  "topics": [
+    "JavaScript",
+    "Web",
+    "Data/AI"
+  ],
+  "source": "site"
+}
